@@ -11,7 +11,7 @@ The system demonstrates distributed stream processing, event-driven
 architecture, streaming consistency handling, and containerized data
 infrastructure.
 
-------------------------------------------------------------------------
+
 
 ##  Architecture
 
@@ -27,35 +27,31 @@ Spark Structured Streaming\
 ↓\
 PostgreSQL (UPSERT Sink)
 
-------------------------------------------------------------------------
+
 
 ##  Tech Stack
 
  
-  Layer              Technology                   Purpose
+     Layer          |     Technology         |      Purpose
  
-  Event Broker       Apache Kafka                 Real-time event
-                                                  streaming
+  Event Broker      |   Apache Kafka         |   Real-time event
+                                                     streaming
 
-  Stream Processing  Apache Spark 3.5             Stateful windowed
-                                                  aggregations
+  Stream Processing |   Apache Spark 3.5     |   Stateful windowed
+                                                    aggregations
 
-  Database           PostgreSQL 16                Analytical storage
+  Database          |   PostgreSQL 16        |   Analytical storage
 
-  Language           Python 3.11                  Producer & Spark logic
+  Language          |   Python 3.11          |   Producer & Spark logic
 
-  Orchestration      Docker Compose               Local container
-                                                  orchestration
+  Orchestration     |   Docker Compose       |   Local container
+                                                    orchestration
   
 
 ##  Project Structure
 
-real_time_crypto_pipeline/ │ ├── docker-compose.yml ├── README.md │ ├──
-producer/ │ ├── Dockerfile │ ├── requirements.txt │ └── producer.py │
-├── spark/ │ ├── Dockerfile │ └── streaming_job.py │ └── db/ └──
-init.sql
-
-
+real_time_crypto_pipeline │ docker-compose.yml | README.md |producer │ Dockerfile 
+│ requirements.txt │ producer.py │ spark/ │ Dockerfile │ streaming_job.py │ db/ | init.sql |
 
 ##  How the Pipeline Works
 
@@ -75,9 +71,7 @@ Example event:
 Kafka acts as the streaming backbone, storing and distributing events
 across partitions for scalable processing.
 
-Topic used:
-
-crypto_ticks
+Topic used: crypto_ticks
 
 
 
