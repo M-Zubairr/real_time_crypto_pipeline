@@ -50,8 +50,9 @@ PostgreSQL (UPSERT Sink)
 
 ##  Project Structure
 
-real_time_crypto_pipeline │ docker-compose.yml | README.md |producer │ Dockerfile 
-│ requirements.txt │ producer.py │ spark/ │ Dockerfile │ streaming_job.py │ db/ | init.sql |
+real_time_crypto_pipeline │ docker-compose.yml | README.md |
+Producer │ Dockerfile │ requirements.txt │ producer.py │ 
+spark/ │ Dockerfile │ streaming_job.py │ db/ | init.sql |
 
 ##  How the Pipeline Works
 
